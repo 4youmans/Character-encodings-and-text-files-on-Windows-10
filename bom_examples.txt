@@ -1,0 +1,10 @@
+Примеры использования BOM
+
+UTF-8 BOM:
+EF BB BF
+
+UTF-16 LE BOM:
+FF FE
+
+UTF-16 BE BOM:
+FE FF
